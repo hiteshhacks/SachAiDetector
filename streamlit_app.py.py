@@ -147,7 +147,6 @@ def analyze_credibility(text):
     fake_news_db = pd.read_csv('attached_assets/fake_news_websites.csv')
     credible_news_db = pd.read_csv('attached_assets/credible_news_websites.csv')
 
-    # Check if content is URL or contains URLs
     urls = []
     if text.startswith(('http://', 'https://')):
         urls.append(text)
